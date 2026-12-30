@@ -67,7 +67,7 @@ On first launch, lazy.nvim bootstraps itself and installs the configured plugins
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/nvim-custom.git `
+git clone https://github.com/maraszm/nvim.git `
     "$env:LOCALAPPDATA\nvim-custom"
 
 $env:NVIM_APPNAME = "nvim-custom"
